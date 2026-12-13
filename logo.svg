@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Zukunft logo">
+  <title>Zukunft</title>
+  <!-- Burgundy ground -->
+  <rect width="512" height="512" rx="96" fill="#8A1538"/>
+  <!-- Letter Z: top bar and diagonal, disappearing behind the gate -->
+  <polygon fill="#E8B84B" points="126,92 402,92 286,254 208,254 298,158 126,158"/>
+  <!-- Quadriga (simplified): eagle over chariot and horses -->
+  <g fill="#E8B84B">
+    <polygon points="256,206 264,220 278,214 268,228 272,242 256,234 240,242 244,228 234,214 248,220"/>
+    <rect x="253" y="232" width="6" height="22"/>
+    <path d="M232 254 v-14 h48 v14 z"/>
+    <path d="M214 254 l4-18 8-8 6 4-4 8 6 14 z M298 254 l-4-18-8-8-6 4 4 8-6 14 z"/>
+  </g>
+  <!-- Brandenburg Gate -->
+  <g fill="#E8B84B">
+    <polygon points="196,262 316,262 402,282 110,282"/>
+    <rect x="104" y="282" width="304" height="22"/>
+    <rect x="118" y="304" width="20" height="92"/>
+    <rect x="160" y="304" width="20" height="92"/>
+    <rect x="202" y="304" width="20" height="92"/>
+    <rect x="246" y="304" width="20" height="92"/>
+    <rect x="290" y="304" width="20" height="92"/>
+    <rect x="332" y="304" width="20" height="92"/>
+    <rect x="374" y="304" width="20" height="92"/>
+    <rect x="110" y="396" width="292" height="12"/>
+  </g>
+  <!-- Open book in German colours -->
+  <path fill="#1A1A1A" d="M92 428 C150 410 218 408 256 434 C294 408 362 410 420 428 L428 448 C368 432 298 432 256 456 C214 432 144 432 84 448 Z"/>
+  <path fill="#DD0000" d="M84 448 C144 432 214 432 256 456 C298 432 368 432 428 448 L430 462 C370 447 300 447 256 470 C212 447 142 447 82 462 Z"/>
+  <path fill="#FFCC00" d="M82 462 C142 447 212 447 256 470 C300 447 370 447 430 462 L432 476 C372 462 302 462 256 484 C210 462 140 462 80 476 Z"/>
+</svg>
