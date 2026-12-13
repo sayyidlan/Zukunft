@@ -61,21 +61,16 @@ Zukunft（德语「未来」）把中国高中生申请德国本科要走的路�
 ```
 .
 ├── index.html   # 单文件站点（全部内容与样式）
-├── worker.js    # Cloudflare Worker，从 KV 伺服静态文件
+├── worker.js    # 静态文件伺服脚本
 ├── logo.svg     # 站点 Logo（矢量版，页眉与 favicon 使用）
 └── README.md    # 本文件
 ```
 
 Logo 说明：酒红圆角底、金色字母 Z、勃兰登堡门剪影、底部黑红金三色翻开的书——Z 是 Zukunft，门是德国，书是留学。
 
-## 部署
+## 本地预览
 
-站点部署在 **Cloudflare Worker + KV** 上，自定义域名 `zukunft.us.ci`：
-
-- Worker 名 `zukunft`，代码即本仓库 `worker.js`：只接受 GET / HEAD，按扩展名返回 MIME 类型，附带 CSP 等安全头，HTML 缓存 5 分钟、静态资源缓存 1 天。
-- 静态文件存在 KV 命名空间 `ZUKUNFT_ASSETS`，键名即路径（`/index.html`、`/logo.svg`、`/logo.webp`、`/sitemap.xml` 等）。
-- 更新内容：把新版 `index.html` 上传覆盖 KV 的 `/index.html` 键即可，无需重新部署 Worker；改 `worker.js` 时才需要重新发布 Worker。
-- 本地预览：直接用浏览器打开 `index.html` 即可（logo 等相对路径资源在同目录时正常显示）。
+纯静态站点，无构建步骤：直接用浏览器打开 `index.html` 即可阅读（logo 等相对路径资源在同目录时正常显示）。在线版见 https://zukunft.us.ci/ 。
 
 ## 参与贡献
 
